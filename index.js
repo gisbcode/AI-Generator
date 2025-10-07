@@ -19,13 +19,13 @@ function showAdvice(response) {
     let typewriter = new Typewriter(adviceElement, {
       autoStart: true,
       cursor: "",
-      delay: 50,
+      delay: 20,
       loop: false,
       deleteSpeed: 999999,
     });
 
     lines.forEach((line) => {
-      typewriter = typewriter.typeString(line + "<br>").pauseFor(500);
+      typewriter = typewriter.typeString(line + "<br>").pauseFor(300);
     });
 
     typewriter.start();
